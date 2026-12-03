@@ -46,3 +46,4 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 - rbt companion & data base implementation for sensory preferences!
 - ai-writing-detector (wip at the moment)
+- VolunteerConnect - Web application designed to help college students find volunteer opportunities that fit their schedules and interests.
