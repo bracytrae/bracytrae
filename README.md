@@ -38,7 +38,8 @@ I bring an outgoing, people-oriented perspective to software engineering and con
   - Mathematical approach to runtime complexity in DSA + understanding auxiliary space complexity
   - Foundations of data-base design (PK, FK, relationships, ERD's, normalization, SQL commands, SQL joins, SQL clauses, referential integrity, etc...)
   - Docker image/Containerization
-  - Cloud Computing Fundamentals 
+  - Cloud Computing Fundamentals
+  - Becoming a Tutor
     
 * Volunteering Leadership Opportunities + Internships (If possible)
 
