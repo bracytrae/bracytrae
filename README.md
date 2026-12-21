@@ -22,7 +22,7 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 **Tools:** Git/GitHub · Command Line · VS Code · IntelliJ IDEA · PyCharm · CLion · Codex · Claude · Figma · Lucidchart  
 **Operating Systems:** macOS · Windows
 
-## Currently Learning Data Structures & Algorithms
+## Currently Learning Data Structures & Algorithms (Almost finished with CSS 405...)
 
 [dsa-solutions](https://github.com/bracytrae/dsa-solutions) 
 
