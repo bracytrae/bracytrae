@@ -43,3 +43,7 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 - Volunteering Leadership Opportunities + Internships (If possible)
 - Tutoring Opportunities 
+
+## Misc.
+
+- Cleaning up Data Structures and Algorithims assignments and implementing them into my Github w/ clean comments 
