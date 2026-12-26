@@ -34,11 +34,12 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 - Cloud computing practices for Software Development 
 - Agile Development
 - SQL and improving my Database Design abilities
-    
-* Volunteering Leadership Opportunities + Internships (If possible)
 
 ## Currently Building
 
 - rbt companion 
 
+## Extracurriculars 
 
+- Volunteering Leadership Opportunities + Internships (If possible)
+- Tutoring 
