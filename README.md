@@ -22,10 +22,6 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 **Tools:** Git/GitHub · Command Line · VS Code · IntelliJ IDEA · PyCharm · CLion · Codex · Claude · Figma · Lucidchart  
 **Operating Systems:** macOS · Windows
 
-[dsa-solutions](https://github.com/bracytrae/dsa-solutions) 
-
-<sub><em>DSA progress including documentation: 15 of 75 problems completed</em></sub>
-
 <sub><em>Psst... Codédex has been pivotal to my growth as a software engineer.. &lt;3.</em></sub>
 
 ## Currently Interested In
