@@ -42,4 +42,4 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 ## Extracurriculars 
 
 - Volunteering Leadership Opportunities + Internships (If possible)
-- Tutoring 
+- Tutoring Opportunities 
