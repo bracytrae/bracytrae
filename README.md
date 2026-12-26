@@ -24,14 +24,16 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 <sub><em>Psst... Codédex has been pivotal to my growth as a software engineer.. &lt;3.</em></sub>
 
-## Currently Interested In
+## Currently Exploring 
 
-  - Strengthening my DSA Skills 
-  - DevOps & Deployment
-  - GitHub Actions AI features
-  - GitLab AI
-  - Foundations of data-base design --> (PK, FK, relationships, ERD's, normalization, SQL commands, SQL joins, SQL clauses, referential integrity, etc...)
-  - Docker Image/Containerization, API Integration
+- More of Git and Github Features 
+- REST APIs
+- Automated testing
+- CI/CD
+- Docker
+- Cloud computing practices for Software Development 
+- Agile Development
+- SQL and improving my Database Design abilities
     
 * Volunteering Leadership Opportunities + Internships (If possible)
 
