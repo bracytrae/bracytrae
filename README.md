@@ -26,7 +26,8 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 ## Currently Exploring 
 
-- More of Git and Github Features 
+- More of Git and Github Features, GitLab AI, GitHub Actions AI features
+- DevOps & Deployment
 - REST APIs
 - Automated testing
 - CI/CD
@@ -34,10 +35,11 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 - Cloud computing practices for Software Development 
 - Agile Development
 - SQL and improving my Database Design abilities
+- Docker Image/Containerization, API Integration
   
 ## Currently Building
 
-- rbt companion 
+- rbt companion & data base implementation for sensory preferences!
 
 ## Misc.
 
