@@ -26,16 +26,17 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 ## Currently Exploring 
 
-- More of Git and Github Features, GitLab AI, GitHub Actions AI features
-- DevOps & Deployment
-- REST APIs
-- Automated testing
-- CI/CD
-- Docker
-- Cloud computing practices for Software Development 
-- Agile Development
-- SQL and improving my Database Design abilities
-- Docker Image/Containerization, API Integration
+- Advanced Git & Version Control Workflows
+- AI-Assisted Software Development
+- DevOps & CI/CD Automation
+- REST API Design & Integration
+- Automated Testing & Software Quality Assurance
+- Containerization & Deployment
+- Cloud Infrastructure & Architecture in Software Development 
+- Agile Software Development Practices
+- Advanced SQL & Database Design
+- Software Architecture & Design Patterns
+- Application Security & Secure Coding Practices
   
 ## Currently Building
 
