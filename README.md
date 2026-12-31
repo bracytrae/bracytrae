@@ -24,6 +24,17 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 <sub><em>Psst... Codédex has been pivotal to my growth as a software engineer.. &lt;3.</em></sub>
 
+# Currently Exploring 
+
+- More of Git and Github Features 
+- REST APIs
+- Automated testing
+- CI/CD
+- Docker
+- Cloud computing practices for Software Development 
+- Agile Development
+- SQL and improving my Database Design abilities
+  
 ## Currently Building
 
 - rbt companion 
