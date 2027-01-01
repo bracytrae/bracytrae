@@ -24,7 +24,7 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 <sub><em>Psst... Codédex has been pivotal to my growth as a software engineer. &lt;3.</em></sub>
 
-<sub>tip for any tech major --> approach technology with a childlike spirit, listen to your intution it's your best freind, and do what makes you happy, it makes it so much easier.</sub>
+<sub>tip for any tech major --> approach technology with a childlike spirit, listen to your intuition it's your best friend, and do what make's you happy, it makes tech bearable and fun again.</sub>
 
 ## Currently Exploring 
 
