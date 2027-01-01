@@ -43,8 +43,8 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 ## Extra Things 
 
-- pursuing Network+, Cloud+, and Security+ Certifications for Software Engineering just for more skills and tangibility on top of the things I've already done
-- pursue more certificates after college depending on funded certifications programs, my professional interests, and career opportunities 
+- Pursuing Network+, Cloud+, and Security+ Certifications for Software Engineering just for more skills and tangibility on top of the things I've already done
+- Pursue more certificates after college depending on funded certifications programs, my professional interests, and career opportunities 
   
 ## Misc.
 
