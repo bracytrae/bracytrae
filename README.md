@@ -28,7 +28,7 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 - Advanced Git & Version Control Workflows
 - AI-Assisted Software Development
-- DevOps & CI/CD Automation
+- DevOps & CI/CD Automationp
 - REST API Design & Integration
 - Automated Testing & Software Quality Assurance
 - Containerization & Deployment
@@ -44,7 +44,8 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 ## Extra Things 
 
-- pursuing network+, cloud+, security+ certifications for software engineering just for more skills and tangibility on top of the things I've already done 
+- pursuing network+, cloud+, security+ certifications for software engineering just for more skills and tangibility on top of the things I've already done
+- pursue more certificates after college depending on funded certifications programs, my professional interests, and career opportunities 
   
 ## Misc.
 
