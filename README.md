@@ -42,6 +42,10 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 - rbt companion & data base implementation for sensory preferences!
 
+## Extra Things 
+
+- pursuing network+, cloud+, security+ certifications for software engineering just for more skills and tangibility on top of the things I've already done 
+  
 ## Misc.
 
 - Cleaning up Data Structures and Algorithims assignments and implementing them into my Github w/ clean comments 
