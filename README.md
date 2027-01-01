@@ -28,15 +28,12 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 
 - Advanced Git & Version Control Workflows
 - AI-Assisted Software Development
-- DevOps & CI/CD Automationp
+- DevOps & CI/CD Automation
 - REST API Design & Integration
-- Automated Testing & Software Quality Assurance
+- Automated Testing 
 - Containerization & Deployment
-- Cloud Infrastructure & Architecture in Software Development 
 - Agile Software Development Practices
 - Advanced SQL & Database Design
-- Software Architecture & Design Patterns
-- Application Security & Secure Coding Practices
   
 ## Currently Building
 
