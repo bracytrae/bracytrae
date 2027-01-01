@@ -22,7 +22,9 @@ I bring an outgoing, people-oriented perspective to software engineering and con
 **Tools:** Git/GitHub · Command Line · VS Code · IntelliJ IDEA · PyCharm · CLion · Codex · Claude · Figma · Lucidchart  
 **Operating Systems:** macOS · Windows
 
-<sub><em>Psst... Codédex has been pivotal to my growth as a software engineer.. &lt;3.</em></sub>
+<sub><em>Psst... Codédex has been pivotal to my growth as a software engineer. &lt;3.</em></sub>
+
+<sub>tip for any tech major --> approach technology with a childlike spirit, listen to your intution it's your best freind, and do what makes you happy, it makes it so much easier.</sub>
 
 ## Currently Exploring 
 
